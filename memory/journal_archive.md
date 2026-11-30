@@ -27,3 +27,10 @@ Tóm tắt: EXECUTE theo lịch, 0 tín hiệu, 0 lệnh, 0 cảnh báo.
 - Equity 99,749.60; -0.25% so với SPY -0.19%; breakers đều tắt.
 - Shadow check OK; trượt giá lệnh thị trường +1.2 bps (backtest giả định 5 bps).
 - Tìm tin nghèo nàn (2 lượt), sentiment ghi no_news cho cả 11 mã.
+
+## 2026-11-02
+Tóm tắt: EXECUTE theo lịch, 1 tín hiệu (AMZN) bị chặn, 0 lệnh, 0 cảnh báo.
+- Mua AMZN bị chặn: gap_too_large (ref 253.14 vs close 240.35 = +5.32%, ngưỡng ±3%).
+- Equity 99,749.60; +0.00% so với SPY -0.58%; breakers đều tắt, drawdown 0.25%.
+- Shadow check OK; trượt giá thị trường +1.2 bps (backtest giả định 5 bps).
+- Tìm tin nghèo nàn (2 lượt), sentiment ghi no_news cho cả 11 mã.
