@@ -1,0 +1,13 @@
+{"date": "2026-12-07", "web_searches": 4, "items": [
+  {"symbol": "AAPL", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "MSFT", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "NVDA", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "AMZN", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "GOOGL", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "META", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "JPM", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "XOM", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "JNJ", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "PG", "score": 0.0, "confidence": 0.0, "reason": "No dated, symbol-specific news found in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "SPY", "score": -0.1, "confidence": 0.3, "reason": "Final 2026 FOMC (Dec 8-9) and CPI (Dec 10) ahead; previews call the rebound fragile, hawkish outlook could revive volatility.", "no_news": false, "n_sources": 2, "sources": ["https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets", "https://tradingeconomics.com/articles/12042026175734.htm"]}
+]}

@@ -87,3 +87,14 @@ date,symbol,score,confidence,no_news,n_sources,reason,sources,ref_close,ref_clos
 2026-11-30,PG,0,0,true,0,No dated news for this week found in search results.,,172.8600,2026-11-27,2026-11-30T15:09:49+00:00
 2026-11-30,SPY,0,0,true,0,No dated news for this week found in search results.,,728.3200,2026-11-27,2026-11-30T15:09:49+00:00
 2026-11-30,XOM,0,0,true,0,No dated news for this week found in search results.,,160.1800,2026-11-27,2026-11-30T15:09:49+00:00
+2026-12-07,AAPL,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,345.8700,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,AMZN,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,254.5200,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,GOOGL,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,285.3900,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,JNJ,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,268.2900,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,JPM,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,317.8500,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,META,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,625.7000,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,MSFT,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,450.0000,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,NVDA,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,138.8100,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,PG,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,175.8800,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,SPY,-0.1,0.3,false,2,"Final 2026 FOMC (Dec 8-9) and CPI (Dec 10) ahead; previews call the rebound fragile, hawkish outlook could revive volatility.",https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets | https://tradingeconomics.com/articles/12042026175734.htm,728.0800,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-07,XOM,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,162.3000,2026-12-04,2026-12-07T15:09:38+00:00
