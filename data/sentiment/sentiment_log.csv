@@ -98,3 +98,14 @@ date,symbol,score,confidence,no_news,n_sources,reason,sources,ref_close,ref_clos
 2026-12-07,PG,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,175.8800,2026-12-04,2026-12-07T15:09:38+00:00
 2026-12-07,SPY,-0.1,0.3,false,2,"Final 2026 FOMC (Dec 8-9) and CPI (Dec 10) ahead; previews call the rebound fragile, hawkish outlook could revive volatility.",https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets | https://tradingeconomics.com/articles/12042026175734.htm,728.0800,2026-12-04,2026-12-07T15:09:38+00:00
 2026-12-07,XOM,0,0,true,0,"No dated, symbol-specific news found in this week's searches.",,162.3000,2026-12-04,2026-12-07T15:09:38+00:00
+2026-12-14,AAPL,0,0,true,0,No reliable symbol-specific source in this week's searches.,,338.6500,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,AMZN,0,0,true,0,No reliable symbol-specific source in this week's searches.,,252.3900,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,GOOGL,0,0,true,0,No reliable symbol-specific source in this week's searches.,,268.8500,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,JNJ,0,0,true,0,No reliable symbol-specific source in this week's searches.,,258.4800,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,JPM,0,0,true,0,No reliable symbol-specific source in this week's searches.,,302.9000,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,META,0,0,true,0,No reliable symbol-specific source in this week's searches.,,687.3400,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,MSFT,0,0,true,0,No reliable symbol-specific source in this week's searches.,,439.9100,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,NVDA,-0.5,0.5,false,2,AI-trade selloff around Dec 10 2026; reports of large one-day market value loss for Nvidia amid AI financing fears.,https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/ | https://businessday.co.za/markets/2026-12-10-wall-st-tumbles-as-renewed-ai-fears-jolt-tech-shares,127.5300,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,PG,0,0,true,0,No reliable symbol-specific source in this week's searches.,,173.0600,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,SPY,-0.3,0.4,false,2,Broad market weak on AI-trade selloff and rate-hike expectations; inflation data ahead.,https://businessday.co.za/markets/2026-12-10-wall-st-tumbles-as-renewed-ai-fears-jolt-tech-shares | https://nai500.com/blog/2026/12/global-tech-sell-off-deepens-as-ai-trade-fed-bite/,705.2900,2026-12-11,2026-12-14T15:08:38+00:00
+2026-12-14,XOM,0,0,true,0,No reliable symbol-specific source in this week's searches.,,152.5400,2026-12-11,2026-12-14T15:08:38+00:00

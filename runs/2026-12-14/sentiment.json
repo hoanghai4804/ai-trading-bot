@@ -1,0 +1,13 @@
+{"date": "2026-12-14", "web_searches": 3, "items": [
+  {"symbol": "AAPL", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "MSFT", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "NVDA", "score": -0.5, "confidence": 0.5, "reason": "AI-trade selloff around Dec 10 2026; reports of large one-day market value loss for Nvidia amid AI financing fears.", "no_news": false, "n_sources": 2, "sources": ["https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/", "https://businessday.co.za/markets/2026-12-10-wall-st-tumbles-as-renewed-ai-fears-jolt-tech-shares"]},
+  {"symbol": "AMZN", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "GOOGL", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "META", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "JPM", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "XOM", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "JNJ", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "PG", "score": 0.0, "confidence": 0.0, "reason": "No reliable symbol-specific source in this week's searches.", "no_news": true, "n_sources": 0, "sources": []},
+  {"symbol": "SPY", "score": -0.3, "confidence": 0.4, "reason": "Broad market weak on AI-trade selloff and rate-hike expectations; inflation data ahead.", "no_news": false, "n_sources": 2, "sources": ["https://businessday.co.za/markets/2026-12-10-wall-st-tumbles-as-renewed-ai-fears-jolt-tech-shares", "https://nai500.com/blog/2026/12/global-tech-sell-off-deepens-as-ai-trade-fed-bite/"]}
+]}
