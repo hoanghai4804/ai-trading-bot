@@ -49,3 +49,11 @@ Tóm tắt: EXECUTE theo lịch, 1 lệnh mua JNJ đã khớp, 0 cảnh báo.
 - Shadow check OK; trượt giá thị trường +2.2 bps tất cả thời gian (backtest giả định 5 bps).
 - Equity 99,749.60; +0.00% so với SPY -0.49%; từ đầu -0.25% so với SPY -3.06%.
 - Tìm tin 4 lượt: JNJ có tin earnings (lợi nhuận GAAP giảm do chi phí talc, nâng guidance); META/JPM/PG không có nguồn tin cậy.
+
+## 2026-11-23
+Tóm tắt: EXECUTE theo lịch, 0 tín hiệu, 0 lệnh mới, 0 cảnh báo.
+- Không có tín hiệu mua; mức cắt lỗ JNJ đã khớp giữa tuần trước (17 @ 273.88, 18/11/2026), hiện 100% tiền mặt.
+- Không có lệnh nào bị chặn; breakers đều tắt, drawdown 0.48%, tuần trước -0.23%.
+- Shadow check OK; trượt giá thị trường +2.2 bps tất cả thời gian (backtest giả định 5 bps).
+- Equity 99,515.90; từ đầu -0.48% so với SPY -6.24% (bot vượt trội thị trường).
+- Tìm tin 4 lượt: AAPL/META/AMZN tích cực (gần kỷ lục, JPMorgan chọn làm top pick); NVDA và SPY hơi tiêu cực; JPM/XOM/JNJ/PG không có nguồn tin đáng tin cậy.
