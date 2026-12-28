@@ -1,0 +1,159 @@
+{
+  "mode": "EXECUTE",
+  "status": "ok",
+  "report_mode": "full",
+  "scheduled": true,
+  "today": "2026-12-28",
+  "as_of": "2026-12-27",
+  "market_open": true,
+  "signal_window_sessions": 5,
+  "account": {
+    "equity": 99515.9,
+    "cash_before": 99515.9,
+    "cash": 90208.07,
+    "positions": 2,
+    "new_positions_this_week": 0
+  },
+  "benchmark": {
+    "symbol": "SPY",
+    "price": 736.8
+  },
+  "performance": {
+    "since_last_run": {
+      "from": "2026-12-21",
+      "return": 0.0,
+      "benchmark_return": 0.009716188622877375
+    },
+    "since_start": {
+      "from": "2026-10-19",
+      "return": -0.004840402904241814,
+      "benchmark_return": -0.04139263480416078
+    }
+  },
+  "breakers": {
+    "halt": false,
+    "block_new_entries": false,
+    "reasons": [],
+    "previous_week_return": 0.0,
+    "drawdown": 0.004841000000000095,
+    "peak_equity": 100000.0,
+    "current_equity": 99515.9
+  },
+  "positions": [
+    {
+      "symbol": "AMZN",
+      "qty": 18.0,
+      "avg_entry": 274.06,
+      "price": 274.055,
+      "unrealized_pl": -0.09,
+      "unrealized_plpc": -2e-05,
+      "stop": 259.62
+    },
+    {
+      "symbol": "META",
+      "qty": 6.0,
+      "avg_entry": 729.125,
+      "price": 728.9,
+      "unrealized_pl": -1.35,
+      "unrealized_plpc": -0.00031,
+      "stop": 682.47
+    }
+  ],
+  "signals": [
+    {
+      "action": "buy",
+      "symbol": "AMZN"
+    },
+    {
+      "action": "buy",
+      "symbol": "META"
+    }
+  ],
+  "approved": [
+    {
+      "side": "buy",
+      "symbol": "AMZN",
+      "qty": 18,
+      "ref_price": 274.02,
+      "stop_price": 259.62,
+      "reason": "MA20 crossed above MA50 2 session(s) ago"
+    },
+    {
+      "side": "buy",
+      "symbol": "META",
+      "qty": 6,
+      "ref_price": 728.88,
+      "stop_price": 682.47,
+      "reason": "MA20 crossed above MA50 3 session(s) ago"
+    }
+  ],
+  "blocked": [],
+  "orders": [
+    {
+      "side": "buy",
+      "symbol": "AMZN",
+      "status": "filled",
+      "qty": 18.0,
+      "fill_price": 274.06,
+      "stop_price": 259.62
+    },
+    {
+      "side": "buy",
+      "symbol": "META",
+      "status": "filled",
+      "qty": 6.0,
+      "fill_price": 729.125,
+      "stop_price": 682.47
+    }
+  ],
+  "orders_sent": 2,
+  "stop_fills": [],
+  "execution_quality": {
+    "new_fills": 2,
+    "this_run": {
+      "market": {
+        "n": 2,
+        "mean_bps": 2.41
+      },
+      "stop": {
+        "n": 0,
+        "mean_bps": null
+      }
+    },
+    "all_time": {
+      "market": {
+        "n": 4,
+        "mean_bps": 2.2925
+      },
+      "stop": {
+        "n": 2,
+        "mean_bps": 0.53
+      }
+    },
+    "backtest_assumed_bps": 5.0
+  },
+  "shadow_check": {
+    "match": true,
+    "detail": "OK (live == backtest path: buy AMZN, buy META)"
+  },
+  "alerts": [],
+  "next_steps": {
+    "report_path": "reports/weekly/2026-12-28.md",
+    "template": "prompts/templates/report_full.md",
+    "sentiment_file": "runs/2026-12-28/sentiment.json",
+    "sentiment_symbols": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "AMZN",
+      "GOOGL",
+      "META",
+      "JPM",
+      "XOM",
+      "JNJ",
+      "PG",
+      "SPY"
+    ],
+    "max_web_searches": 4
+  }
+}

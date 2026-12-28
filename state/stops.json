@@ -1,1 +1,12 @@
-{}
+{
+  "AMZN": {
+    "stop_price": 259.62,
+    "entry_date": "2026-12-28",
+    "buy_order_id": "tb-2026-12-28-AMZN-buy"
+  },
+  "META": {
+    "stop_price": 682.47,
+    "entry_date": "2026-12-28",
+    "buy_order_id": "tb-2026-12-28-META-buy"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "mode": "EXECUTE",
+  "signal_window_sessions": 5,
+  "today": "2026-12-28",
+  "as_of": "2026-12-27",
+  "dry_run": false,
+  "market_open": true,
+  "equity": 99515.9,
+  "cash": 99515.9,
+  "positions": {},
+  "new_positions_this_week": 0,
+  "stop_fills": [],
+  "signals": [
+    {
+      "symbol": "AMZN",
+      "action": "buy",
+      "as_of": "2026-12-24",
+      "reason": "MA20 crossed above MA50 2 session(s) ago",
+      "cross_date": "2026-12-22",
+      "sessions_since_cross": 2,
+      "close": 274.21,
+      "fast_ma": 259.68899999999996,
+      "slow_ma": 257.6982
+    },
+    {
+      "symbol": "META",
+      "action": "buy",
+      "as_of": "2026-12-24",
+      "reason": "MA20 crossed above MA50 3 session(s) ago",
+      "cross_date": "2026-12-21",
+      "sessions_since_cross": 3,
+      "close": 736.89,
+      "fast_ma": 671.8115,
+      "slow_ma": 648.5006
+    }
+  ],
+  "decision": {
+    "as_of": "2026-12-27",
+    "halt": false,
+    "breakers": {
+      "halt": false,
+      "block_new_entries": false,
+      "reasons": [],
+      "previous_week_return": 0.0,
+      "drawdown": 0.004841000000000095,
+      "peak_equity": 100000.0,
+      "current_equity": 99515.9
+    },
+    "approved": [
+      {
+        "symbol": "AMZN",
+        "side": "buy",
+        "qty": 18,
+        "reason": "MA20 crossed above MA50 2 session(s) ago",
+        "ref_price": 274.02,
+        "stop_price": 259.62,
+        "notional": 4932.36,
+        "risk_amount": 259.1999999999996,
+        "limited_by": "position_cap"
+      },
+      {
+        "symbol": "META",
+        "side": "buy",
+        "qty": 6,
+        "reason": "MA20 crossed above MA50 3 session(s) ago",
+        "ref_price": 728.88,
+        "stop_price": 682.47,
+        "notional": 4373.28,
+        "risk_amount": 278.4599999999998,
+        "limited_by": "position_cap"
+      }
+    ],
+    "blocked": []
+  },
+  "execution": {
+    "dry_run": false,
+    "market_open": true,
+    "orders_sent": 2,
+    "results": [
+      {
+        "symbol": "AMZN",
+        "side": "buy",
+        "status": "filled",
+        "detail": "",
+        "client_order_id": "tb-2026-12-28-AMZN-buy",
+        "order_id": "75917add-1c5e-4a8f-9a54-490683097f6c",
+        "qty": 18.0,
+        "fill_price": 274.06,
+        "stop_price": 259.62
+      },
+      {
+        "symbol": "META",
+        "side": "buy",
+        "status": "filled",
+        "detail": "",
+        "client_order_id": "tb-2026-12-28-META-buy",
+        "order_id": "bb81efbc-03e0-4ce6-a6ca-e0bb595998df",
+        "qty": 6.0,
+        "fill_price": 729.125,
+        "stop_price": 682.47
+      }
+    ],
+    "alerts": []
+  },
+  "warnings": [],
+  "benchmark": {
+    "symbol": "SPY",
+    "price": 736.8
+  },
+  "performance": {
+    "since_last_run": {
+      "from": "2026-12-21",
+      "return": 0.0,
+      "benchmark_return": 0.009716188622877375
+    },
+    "since_start": {
+      "from": "2026-10-19",
+      "return": -0.004840402904241814,
+      "benchmark_return": -0.04139263480416078
+    }
+  },
+  "order_refs": {
+    "tb-2026-12-28-AMZN-buy": 274.02,
+    "tb-2026-12-28-META-buy": 728.88
+  },
+  "shadow_check": {
+    "match": true,
+    "live": [
+      [
+        "AMZN",
+        "buy"
+      ],
+      [
+        "META",
+        "buy"
+      ]
+    ],
+    "shadow": [
+      [
+        "AMZN",
+        "buy"
+      ],
+      [
+        "META",
+        "buy"
+      ]
+    ],
+    "error": null,
+    "only_live": [],
+    "only_shadow": []
+  },
+  "fills": [
+    {
+      "fill_date": "2026-12-28",
+      "order_id": "75917add-1c5e-4a8f-9a54-490683097f6c",
+      "client_order_id": "tb-2026-12-28-AMZN-buy",
+      "symbol": "AMZN",
+      "side": "buy",
+      "type": "market",
+      "qty": 18.0,
+      "ref_price": 274.02,
+      "ref_source": "decision",
+      "fill_price": 274.06,
+      "slippage_bps": 1.46
+    },
+    {
+      "fill_date": "2026-12-28",
+      "order_id": "bb81efbc-03e0-4ce6-a6ca-e0bb595998df",
+      "client_order_id": "tb-2026-12-28-META-buy",
+      "symbol": "META",
+      "side": "buy",
+      "type": "market",
+      "qty": 6.0,
+      "ref_price": 728.88,
+      "ref_source": "decision",
+      "fill_price": 729.125,
+      "slippage_bps": 3.36
+    }
+  ]
+}

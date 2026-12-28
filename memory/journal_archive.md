@@ -57,3 +57,11 @@ Tóm tắt: EXECUTE theo lịch, 0 tín hiệu, 0 lệnh mới, 0 cảnh báo.
 - Shadow check OK; trượt giá thị trường +2.2 bps tất cả thời gian (backtest giả định 5 bps).
 - Equity 99,515.90; từ đầu -0.48% so với SPY -6.24% (bot vượt trội thị trường).
 - Tìm tin 4 lượt: AAPL/META/AMZN tích cực (gần kỷ lục, JPMorgan chọn làm top pick); NVDA và SPY hơi tiêu cực; JPM/XOM/JNJ/PG không có nguồn tin đáng tin cậy.
+
+## 2026-11-30
+Tóm tắt: EXECUTE theo lịch, 0 tín hiệu, 0 lệnh, 0 cảnh báo.
+- Không có tín hiệu mua; không giữ vị thế, 100% tiền mặt.
+- Không có lệnh bị chặn; breakers đều tắt, drawdown 0.48%, tuần trước +0.00%.
+- Shadow check OK; trượt giá thị trường +2.2 bps tất cả thời gian (backtest giả định 5 bps).
+- Equity 99,515.90; +0.00% so với SPY +1.48%; từ đầu -0.48% so với SPY -4.85%.
+- Tìm tin 4 lượt nhưng chỉ ra bài cũ; sentiment ghi no_news cho cả 11 mã. Báo cáo Discord đã gửi.
